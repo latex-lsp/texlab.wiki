@@ -101,7 +101,7 @@ enum ForwardSearchStatus {
 }
 ```
 
-# LSP Enum-Mapping
+# Enum Mapping
 
 The following table describes the mapping of LaTeX and BibTeX structures
 to their `CompletionItemKind` and `SymbolKind`.
