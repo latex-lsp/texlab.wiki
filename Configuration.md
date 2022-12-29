@@ -12,6 +12,8 @@ where TexLab fails to detect the root document.
 
 **Default value**: `null`
 
+In newer versions of `texlab` (5.0.0 or later), the path is relative to the main document (previously, it was relative to the working directory of the server process, which is not ideal).
+
 ---
 
 ## texlab.build.executable
