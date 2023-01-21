@@ -15,11 +15,12 @@ The server does the following steps to figure out the project:
 
 Due to the way, the TeX engine is designed, commands such as `\input` operate on the working directory of the TeX engine instead on the directory of the parent source file. That's why we need to determine the root directory in the server. `texlab` tries the following (in this order):
 
-1. Walk up the directory tree until we find one of these files:
+1. If set, append `texlab.rootDirectory` to the directory of source file and use the result as the directory (*deprecated*)
+2. Walk up the directory tree until we find one of these files:
    - `.texlabroot` 
    - `texlabroot` 
    - `Tectonic.toml`
    If there is such a file, then use its directory as the main directory.
-2. Use the directory of the root source file (files that include the `subfiles` `documentclass` are not considered as possible roots)
+3. Use the directory of the root source file (files that include the `subfiles` `documentclass` are not considered as possible roots)
 
 > **NOTE**: In short, you can use `texlabroot` to manually set the root directory if required. Otherwise, `texlab` uses the directory of the root file.
