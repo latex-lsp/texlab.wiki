@@ -168,6 +168,39 @@ See also [`texlab.diagnostics.allowedPatterns`](#texlabdiagnosticsallowedpattern
 
 ---
 
+## texlab.symbols.allowedPatterns
+
+A list of regular expressions used to filter the list of reported document symbols.
+If specified, only symbols that match _at least one_ of the specified patterns
+are sent to the client. 
+Symbols are filtered recursively so nested symbols can still be sent to the client even though the parent node is removed from the results.
+
+See also [`texlab.symbols.ignoredPatterns`](#texlabsymbolsignoredpatterns).
+
+_Hint_:
+If both `allowedPatterns` and `ignoredPatterns` are set,
+then allowed patterns are applied first. Afterwards, the results are filtered with the ignored patterns.
+
+**Type:** `RegExp[]`
+
+**Default value:** `[]`
+
+---
+
+## texlab.symbols.ignoredPatterns
+
+A list of regular expressions used to filter the list of reported document symbols.
+If specified, only symbols that match _none_ of the specified patterns
+are sent to the client.
+
+See also [`texlab.symbols.allowedPatterns`](#texlabsymbolsallowedpatterns).
+
+**Type:** `RegExp[]`
+
+**Default value:** `[]`
+
+---
+
 ## texlab.formatterLineLength
 
 Defines the maximum amount of characters per line (0 = disable) when formatting BibTeX files.
