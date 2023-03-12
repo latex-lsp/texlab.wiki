@@ -5,7 +5,7 @@ The server provides the following commands through the `workspace/executeCommand
 Removes the auxiliary files produced by compiling the specified LaTeX document.
 At the moment, this command simply calls `latexmk -c` with the currently configured output directory.
 
-Parameters:
+**Parameters**
 
 - `document`: `TextDocumentIdentifier` (_Required_)
 
@@ -14,7 +14,7 @@ Parameters:
 Removes the auxiliary files and the artifacts produced by compiling the specified LaTeX document.
 At the moment, this command simply calls `latexmk -C` with the currently configured output directory.
 
-Parameters:
+**Parameters**
 
 - `document`: `TextDocumentIdentifier` (_Required_)
 
@@ -22,11 +22,11 @@ Parameters:
 
 Upon receiving a `new_name` through the `params`, changes the name of the inner-most environment that contains the specified position.
  
-Parameters
+**Parameters**
 
 - `params`: `ChangeEnvironmentParams` (_Required_)
 
-Types
+**Types**
 
 ```ts
 interface ChangeEnvironmentParams {
@@ -35,3 +35,15 @@ interface ChangeEnvironmentParams {
     newName: string;
 }
 ```
+
+## texlab.showDependencyGraph
+
+Returns a description of the dependency graph in DOT format.
+
+**Parameters**
+
+None
+
+**Returns**
+
+`string` (A description of the graph in [`DOT`](https://graphviz.org/doc/info/lang.html) format)
