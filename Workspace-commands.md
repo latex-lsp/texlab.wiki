@@ -17,3 +17,21 @@ At the moment, this command simply calls `latexmk -C` with the currently configu
 Parameters:
 
 - `document`: `TextDocumentIdentifier` (_Required_)
+
+## texlab.changeEnvironment
+
+Upon receiving a `new_name` through the `params`, changes the name of the inner-most environment that contains the specified position.
+ 
+Parameters
+
+- `params`: `ChangeEnvironmentParams` (_Required_)
+
+Types
+
+```ts
+interface ChangeEnvironmentParams {
+    textDocument: TextDocumentIdentifier;
+    position: Position;
+    newName: string;
+}
+```
