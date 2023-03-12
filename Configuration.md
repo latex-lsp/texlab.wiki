@@ -255,3 +255,34 @@ This corresponds to the `--modifylinebreaks` flag of `latexindent`.
 **Type:** `boolean`
 
 **Default value:** `false`
+
+---
+
+## texlab.experimental.mathEnvironments
+
+Allows extending the list of environments which the server considers as math environments (for example `align*` or `equation`).
+
+**Type:** `string[]`
+
+**Default value:** `[]`
+
+---
+
+## texlab.experimental.enumEnvironments
+
+Allows extending the list of environments which the server considers as enumeration environments (for example `enumerate` or `itemize`).
+
+**Type:** `string[]`
+
+**Default value:** `[]`
+
+---
+
+## texlab.experimental.verbatimEnvironments
+
+Allows extending the list of environments which the server considers as verbatim environments (for example `minted` or `lstlisting`).
+This can be used to suppress diagnostics from environments that do not contain LaTeX code.
+
+**Type:** `string[]`
+
+**Default value:** `[]`
