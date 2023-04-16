@@ -19,6 +19,11 @@ interface BuildTextDocumentParams {
    * The text document to build.
    */
   textDocument: TextDocumentIdentifier;
+
+  /**
+   * The position of the cursor for use in forward search (optional).
+   */
+  position?: Position;
 }
 ```
 
