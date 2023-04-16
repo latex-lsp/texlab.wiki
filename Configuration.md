@@ -258,6 +258,21 @@ This corresponds to the `--modifylinebreaks` flag of `latexindent`.
 
 ---
 
+## texlab.completion.matcher
+
+Modifies the algorithm used to filter the completion items returned to the client.
+Possibles values are:
+- `fuzzy`: Fuzzy string matching (case sensitive)
+- `fuzzy-ignore-case`: Fuzzy string matching (case insensitive)
+- `prefix`: Filter out items that do not start with the search text (case sensitive)
+- `prefix-ignore-case`: Filter out items that do not start with the search text (case insensitive)
+
+**Type:** `string`
+
+**Default value:** `fuzzy-ignore-case`
+
+---
+
 ## texlab.experimental.mathEnvironments
 
 Allows extending the list of environments which the server considers as math environments (for example `align*` or `equation`).
@@ -282,6 +297,18 @@ Allows extending the list of environments which the server considers as enumerat
 
 Allows extending the list of environments which the server considers as verbatim environments (for example `minted` or `lstlisting`).
 This can be used to suppress diagnostics from environments that do not contain LaTeX code.
+
+**Type:** `string[]`
+
+**Default value:** `[]`
+
+---
+
+## texlab.experimental.citationCommands
+
+Allows extending the list of commands which the server considers as citation commands (for example `\cite`). 
+
+ _Hint:_ Additional commands need to be written **without** a leading `\` (e. g. `foo` instead of `\foo`).
 
 **Type:** `string[]`
 
