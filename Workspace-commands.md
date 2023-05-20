@@ -47,3 +47,11 @@ None
 **Returns**
 
 `string` (A description of the graph in [`DOT`](https://graphviz.org/doc/info/lang.html) format)
+
+## texlab.cancelBuild
+
+Cancels all currently active build requests (including builds triggered by `texlab.build.onSave`)
+
+**Parameters**
+
+None
