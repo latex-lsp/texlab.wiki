@@ -20,7 +20,7 @@ At the moment, this command simply calls `latexmk -C` with the currently configu
 
 ## texlab.changeEnvironment
 
-Upon receiving a `new_name` through the `params`, changes the name of the inner-most environment that contains the specified position.
+Upon receiving a `newName` through the `params`, changes the name of the inner-most environment that contains the specified position.
  
 **Parameters**
 
@@ -33,6 +33,30 @@ interface ChangeEnvironmentParams {
     textDocument: TextDocumentIdentifier;
     position: Position;
     newName: string;
+}
+```
+
+## texlab.findEnvironments
+
+Returns a list of all environments that contain the specified position.
+ 
+**Parameters**
+
+- `params`: `TextDocumentPositionParams` (_Required_)
+
+**Returns**
+
+`EnvironmentLocation[]`
+
+**Types**
+
+```ts
+interface EnvironmentLocation {
+    name: {
+        text: string;
+        range: Range;
+    };
+    fullRange: Range;
 }
 ```
 
