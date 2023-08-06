@@ -69,23 +69,33 @@ Set this property to `true` if you want to compile the project after saving a fi
 
 Defines the directory containing the `.aux` files.
 Note that you need to set the aux directory in `latex.build.args` too.
-In this case, use the `-auxdir` flag for `latexmk`.
+In this case, you can use the `-auxdir` flag for `latexmk`.
 
 **Type:** `string`
 
-**Default value:** `.` (the same directory as the TeX file)
+**Default value:** `.` (the same directory as the root directory)
 
 ---
 
 ## texlab.build.logDirectory
 
 Defines the directory containing the build log files.
-Note that you need to set the output directory in `latex.build.args` too.
-In this case, use the `-outdir` flag for `latexmk`.
+Note that you need to change the output directory in your build arguments too.
 
 **Type:** `string`
 
-**Default value:** `.` (the same directory as the TeX file)
+**Default value:** `.` (the same directory as the root directory)
+
+---
+
+## texlab.build.pdfDirectory
+
+Defines the directory containing the output files.
+Note that you need to set the output directory in `latex.build.args` too.
+
+**Type:** `string`
+
+**Default value:** `.` (the same directory as the root directory)
 
 ---
 
