@@ -1,4 +1,7 @@
-The server provides the following commands through the `workspace/executeCommand` request:
+The server provides the some commands through the `workspace/executeCommand` request.
+
+__Note:__
+For simplicity, all commands take at most one argument, that is, the `arguments` array should contain exactly one element or no elements depending on the command.
 
 ## texlab.cleanAuxiliary
 
@@ -7,7 +10,9 @@ At the moment, this command simply calls `latexmk -c` with the currently configu
 
 **Parameters**
 
-- `document`: `TextDocumentIdentifier` (_Required_)
+```ts
+export type CleanAuxiliaryParams = TextDocumentIdentifier;
+```
 
 ## texlab.cleanArtifacts
 
@@ -16,7 +21,9 @@ At the moment, this command simply calls `latexmk -C` with the currently configu
 
 **Parameters**
 
-- `document`: `TextDocumentIdentifier` (_Required_)
+```ts
+export type CleanArtifactsParams = TextDocumentIdentifier;
+```
 
 ## texlab.changeEnvironment
 
@@ -24,14 +31,8 @@ Upon receiving a `newName` through the `params`, changes the name of the inner-m
  
 **Parameters**
 
-- `params`: `ChangeEnvironmentParams` (_Required_)
-
-**Types**
-
 ```ts
-interface ChangeEnvironmentParams {
-    textDocument: TextDocumentIdentifier;
-    position: Position;
+export interface ChangeEnvironmentParams extends TextDocumentPositionParams {
     newName: string;
 }
 ```
@@ -42,16 +43,16 @@ Returns a list of all environments that contain the specified position.
  
 **Parameters**
 
-- `params`: `TextDocumentPositionParams` (_Required_)
+```ts
+export type FindEnvironmentsParams = TextDocumentPositionParams;
+```
 
 **Returns**
 
-`EnvironmentLocation[]`
-
-**Types**
+`EnvironmentLocation[]`, where
 
 ```ts
-interface EnvironmentLocation {
+export interface EnvironmentLocation {
     name: {
         text: string;
         range: Range;
