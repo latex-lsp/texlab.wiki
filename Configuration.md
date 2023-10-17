@@ -182,7 +182,7 @@ _Hint_:
 If both `allowedPatterns` and `ignoredPatterns` are set,
 then allowed patterns are applied first. Afterwards, the results are filtered with the ignored patterns.
 
-**Type:** `RegExp[]`
+**Type:** `string[]`
 
 **Default value:** `[]`
 
@@ -196,7 +196,7 @@ are sent to the client.
 
 See also [`texlab.diagnostics.allowedPatterns`](#texlabdiagnosticsallowedpatterns).
 
-**Type:** `RegExp[]`
+**Type:** `string[]`
 
 **Default value:** `[]`
 
@@ -215,7 +215,7 @@ _Hint_:
 If both `allowedPatterns` and `ignoredPatterns` are set,
 then allowed patterns are applied first. Afterwards, the results are filtered with the ignored patterns.
 
-**Type:** `RegExp[]`
+**Type:** `string[]`
 
 **Default value:** `[]`
 
@@ -229,7 +229,7 @@ are sent to the client.
 
 See also [`texlab.symbols.allowedPatterns`](#texlabsymbolsallowedpatterns).
 
-**Type:** `RegExp[]`
+**Type:** `string[]`
 
 **Default value:** `[]`
 
