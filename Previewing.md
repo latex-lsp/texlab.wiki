@@ -193,3 +193,29 @@ Select the Visual Studio Code preset in the Skim preferences (Skim -> Preference
 You can execute the search by pressing `Shift+⌘+Click` in the PDF document.
 
 ---
+
+## Sioyek
+
+### Forward Search & Inverse Search
+
+Add the following lines to your editor config:
+
+```json
+  "texlab.forwardSearch.executable": "sioyek",
+  "texlab.forwardSearch.args": [
+    "--reuse-window",
+    "--execute-command",
+    "toggle_synctex",
+    "--inverse-search",
+    "code -r -g \"%%1:%%2\"",
+    "--forward-search-file",
+    "%f",
+    "--forward-search-line",
+    "%l",
+    "%p",  
+],
+```
+
+If needed, swap out `code` for another editor.
+
+---
