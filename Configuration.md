@@ -312,6 +312,16 @@ Possibles values are:
 
 ---
 
+## texlab.experimental.followPackageLinks
+
+If set to `true`, dependencies of custom packages are resolved and included in the dependency graph.
+
+**Type:** `boolean`
+
+**Default value:** `false`
+
+---
+
 ## texlab.experimental.mathEnvironments
 
 Allows extending the list of environments which the server considers as math environments (for example `align*` or `equation`).
