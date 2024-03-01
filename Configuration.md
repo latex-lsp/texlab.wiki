@@ -312,6 +312,27 @@ Possibles values are:
 
 ---
 
+## texlab.inlayHints.labelDefinitions
+
+When enabled, the server will return inlay hints for `\label`-like commands.
+
+**Type:** `boolean`
+
+**Default value:** `true`
+
+---
+
+## texlab.inlayHints.labelReferences
+
+When enabled, the server will return inlay hints for `\ref`-like commands.
+
+**Type:** `boolean`
+
+**Default value:** `true`
+
+---
+
+
 ## texlab.experimental.followPackageLinks
 
 If set to `true`, dependencies of custom packages are resolved and included in the dependency graph.
