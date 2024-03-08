@@ -170,7 +170,7 @@ You can execute the search by pressing `Modifier+Click` in the PDF document.
 
 We recommend [Skim](https://skim-app.sourceforge.io/) on macOS since it is the only native viewer that supports SyncTeX.
 
-Additionally, enable the "Reload automatically" setting in the Skim preferences (Skim -> Preferences -> Sync -> Check for file changes).
+Additionally, **disable** the "Reload automatically" setting in the Skim preferences (Skim -> Preferences -> Sync -> Check for file changes).
 
 ### Forward Search
 
@@ -179,7 +179,7 @@ Add the following lines to your editor config:
 ```json
 {
   "texlab.forwardSearch.executable": "/Applications/Skim.app/Contents/SharedSupport/displayline",
-  "texlab.forwardSearch.args": ["%l", "%p", "%f"]
+  "texlab.forwardSearch.args": ["-r", "%l", "%p", "%f"]
 }
 ```
 
