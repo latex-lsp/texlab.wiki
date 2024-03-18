@@ -165,6 +165,17 @@ Lint using [chktex](https://www.nongnu.org/chktex/) after editing a file.
 
 ---
 
+## texlab.chktex.additionalArgs
+
+Additional command line arguments that are passed to [chktex](https://www.nongnu.org/chktex/) after editing a file.
+Don't redefine the `-I` and `-f` flags as they are set by the server.
+
+**Type:** `string[]`
+
+**Default value:** `[]`
+
+---
+
 ## texlab.diagnosticsDelay
 
 Delay in milliseconds before reporting diagnostics.
