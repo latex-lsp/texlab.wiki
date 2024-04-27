@@ -397,6 +397,18 @@ Allows extending the list of commands which the server considers as citation com
 
 ---
 
+## texlab.experimental.labelDefinitionCommands
+
+Allows extending the list of `\label`-like commands.
+
+ _Hint:_ Additional commands need to be written **without** a leading `\` (e. g. `foo` instead of `\foo`).
+
+**Type:** `string[]`
+
+**Default value:** `[]`
+
+---
+
 ## texlab.experimental.labelReferenceCommands
 
 Allows extending the list of `\ref`-like commands.
