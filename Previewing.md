@@ -14,12 +14,15 @@ Previewing can be configured in a variety of ways:
    because `texlab` does not get notified by `latexmk` when a document gets built.
    Instead, you can use `texlab.build.onSave`.
 
-In the following sections, we will give forward search configurations for several popular viewers.
+In the following sections, we will give SyncTeX configurations for several popular viewers.
 If your viewer is not listed here, you can send us a pull request or create an issue.
 
-The inverse search configuration depends on the editor.
-In this section, we will give instructions for [Visual Studio Code](https://code.visualstudio.com/).
-However, these settings can easily be adapted to other editors.
+
+If you editor supports the `window/showDocument` request, 
+then you can use `texlab inverse-search --input <FILE> --line <LINE>` to forward the inverse search to the editor.
+
+In this section, we will give instructions for the `texlab inverse-search` subcommand. 
+If your editor does not support it or the path of `texlab` is not fixed/known, then you need to adapt the commands to your editor.
 Some plugins can help with setting up inverse search:
 
 - `Neovim`: [`f3fora/nvim-texlabconfig`](https://github.com/f3fora/nvim-texlabconfig)
@@ -54,10 +57,8 @@ Add the following lines to your editor config:
 Add the following line to your SumatraPDF settings file (Menu -> Settings -> Advanced Options):
 
 ```ini
-InverseSearchCmdLine = "C:\Users\{User}\AppData\Local\Programs\Microsoft VS Code\Code.exe" -g "%f":%l
+InverseSearchCmdLine = "texlab inverse-search --input "%f" --line %l"
 ```
-
-> **Note**: Please make sure to replace `{User}` with your Windows username.
 
 You can execute the search by pressing `Alt+DoubleClick` in the PDF document.
 
@@ -75,7 +76,7 @@ Add the following lines to your editor config:
 ```json
 {
   "texlab.forwardSearch.executable": "evince-synctex",
-  "texlab.forwardSearch.args": ["-f", "%l", "%p", "\"code -g %f:%l\""]
+  "texlab.forwardSearch.args": ["-f", "%l", "%p", "\"texlab -i %f -l %l\""]
 }
 ```
 
@@ -103,10 +104,10 @@ Add the following lines to your editor config:
 
 Change the editor of Okular (Settings -> Configure Okular... -> Editor) to "Custom Text Editor"
 and set the editor command.
-For Visual Studio Code, you can use the following command:
+For `texlab inverse-search`, you can use the following command:
 
 ```bash
-code -g "%f":%l
+texlab inverse-search -i "%f" -l %l
 ```
 
 You can execute the search by pressing `Shift+Click` in the PDF document.
@@ -132,7 +133,7 @@ Add the following lines to your `~/.config/zathura/zathurarc` file:
 
 ```bash
 set synctex true
-set synctex-editor-command "code -g %{input}:%{line}"
+set synctex-editor-command "texlab inverse-search -i %{input} -l %{line}"
 ```
 
 You can execute the search by pressing `Ctrl+Click` in the PDF document.
@@ -157,7 +158,7 @@ Add the following lines to your editor config:
 Change the source editor setting (Edit -> Settings... -> Behavior -> Source editor) to:
 
 ```bash
-code -g "%1":%2
+texlab inverse-search -i "%1" -l %2
 ```
 
 and select a mouse button modifier (Edit -> Settings... -> Behavior -> Modifiers -> Mouse button modifiers -> Open in Source Editor)
@@ -189,7 +190,7 @@ to `texlab.forwardSearch.args`.
 
 ### Inverse Search
 
-Select the Visual Studio Code preset in the Skim preferences (Skim -> Preferences -> Sync -> PDF-TeX Sync support).
+Select your editor preset in the Skim preferences (Skim -> Preferences -> Sync -> PDF-TeX Sync support).
 You can execute the search by pressing `Shift+⌘+Click` in the PDF document.
 
 ---
@@ -207,7 +208,7 @@ Add the following lines to your editor config:
     "--execute-command",
     "toggle_synctex",
     "--inverse-search",
-    "code -r -g \"%%1:%%2\"",
+    "texlab inverse-search -i \"%%1\" -l %%2",
     "--forward-search-file",
     "%f",
     "--forward-search-line",
@@ -215,7 +216,5 @@ Add the following lines to your editor config:
     "%p",  
 ],
 ```
-
-If needed, swap out `code` for another editor.
 
 ---
