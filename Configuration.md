@@ -2,20 +2,6 @@ This page describes the configuration settings that the server will query from t
 
 ---
 
-## texlab.rootDirectory
-
-Defines the directory from which the source files get compiled.
-You may need to set this property for multi-folder projects
-where TexLab fails to detect the root document.
-
-**Type:** `string | null`
-
-**Default value**: `null`
-
-In newer versions of `texlab` (5.0.0 or later), the path is relative to the main document (previously, it was relative to the working directory of the server process, which is not ideal).
-
----
-
 ## texlab.build.executable
 
 Defines the executable of the LaTeX build tool.
