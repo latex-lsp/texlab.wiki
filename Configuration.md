@@ -409,7 +409,7 @@ Allows extending the list of `\ref`-like commands.
 
 ## texlab.experimental.labelDefinitionPrefixes
 
-Allows associating a label command with a custom prefix.
+Allows associating a label definition command with a custom prefix.
 Consider,
 
 ```tex
@@ -428,6 +428,7 @@ will make the server recognize the `thm:foo` label.
 
 ## texlab.experimental.labelReferencePrefixes
 
+Allows associating a label reference command with a custom prefix.
 See `texlab.experimental.labelDefinitionPrefixes` for more details.
 
 **Type:** `(string, string)[]`
