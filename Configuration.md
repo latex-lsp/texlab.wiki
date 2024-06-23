@@ -404,3 +404,32 @@ Allows extending the list of `\ref`-like commands.
 **Type:** `string[]`
 
 **Default value:** `[]`
+
+---
+
+## texlab.experimental.labelDefinitionPrefixes
+
+Allows associating a label command with a custom prefix.
+Consider,
+
+```tex
+\newcommand{\thm}[1]{\label{thm:#1}}
+\thm{foo}
+```
+
+Then setting `texlab.experimental.labelDefinitionPrefixes` to `[["thm", "thm:"]]` and adding "thm" to `texlab.experimental.labelDefinitionCommands` 
+will make the server recognize the `thm:foo` label.
+
+**Type:** `(string, string)[]`
+
+**Default value:** `[]`
+
+---
+
+## texlab.experimental.labelReferencePrefixes
+
+See `texlab.experimental.labelDefinitionPrefixes` for more details.
+
+**Type:** `(string, string)[]`
+
+**Default value:** `[]`
