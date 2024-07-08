@@ -51,6 +51,18 @@ Set this property to `true` if you want to compile the project after saving a fi
 
 ---
 
+## texlab.build.useFileList
+
+When set to `true`, the server will use the `.fls` files produced by the TeX engine as an additional input for the project detection.
+
+Note that enabling this property might have an impact on performance.
+
+**Type:** `boolean`
+
+**Default value:** `false`
+
+---
+
 ## texlab.build.auxDirectory
 
 When not using `latexmk`, provides a way to define the directory containing the `.aux` files.
