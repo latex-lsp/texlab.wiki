@@ -341,6 +341,15 @@ When enabled, the server will return inlay hints for `\ref`-like commands.
 
 ---
 
+## texlab.inlayHints.maxLength
+
+When set, the server will truncate the text of the inlay hints to the specified length.
+
+**Type:** `int | null`
+
+**Default value:** `null`
+
+---
 
 ## texlab.experimental.followPackageLinks
 
