@@ -306,6 +306,23 @@ This corresponds to the `--modifylinebreaks` flag of `latexindent`.
 
 ---
 
+## texlab.latexindent.replacement
+
+Defines an additional replacement flag that is added when calling `latexindent`.
+This can be one of the following:
+- `'-r'` 
+- `'-rv'` 
+- `'-rr'`
+- `null`
+
+By default no replacement flag is passed.
+
+**Type:** string
+
+**Default value:** `null`
+
+---
+
 ## texlab.completion.matcher
 
 Modifies the algorithm used to filter the completion items returned to the client.
