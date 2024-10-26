@@ -310,9 +310,9 @@ This corresponds to the `--modifylinebreaks` flag of `latexindent`.
 
 Defines an additional replacement flag that is added when calling `latexindent`.
 This can be one of the following:
-- `'-r'` 
-- `'-rv'` 
-- `'-rr'`
+- `"-r"` 
+- `"-rv"` 
+- `"-rr"`
 - `null`
 
 By default no replacement flag is passed.
