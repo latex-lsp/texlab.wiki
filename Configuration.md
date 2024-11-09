@@ -102,6 +102,18 @@ When using a `latexmkrc` file, `texlab` will automatically infer the correct set
 
 ---
 
+## texlab.build.filename
+
+Allows overriding the default file name of the build artifact. 
+This setting is used to find the correct PDF file to open during forward search.
+
+**Type:** `string`
+
+**Default value:** `null` (by default, the server searches for `foo.pdf` if the main document is named `foo.tex`)
+
+---
+
+
 ## (DEPRECATED) texlab.auxDirectory
 
 Defines the directory containing the build artifacts.
