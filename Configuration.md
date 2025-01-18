@@ -482,6 +482,18 @@ Allows extending the list of `\ref`-like commands.
 
 ---
 
+## texlab.experimental.labelReferenceCommands
+
+Allows extending the list of `\crefrange`-like commands.
+
+ _Hint:_ Additional commands need to be written **without** a leading `\` (e. g. `foo` instead of `\foo`).
+
+**Type:** `string[]`
+
+**Default value:** `[]`
+
+---
+
 ## texlab.experimental.labelDefinitionPrefixes
 
 Allows associating a label definition command with a custom prefix.
