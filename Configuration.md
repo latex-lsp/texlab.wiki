@@ -482,7 +482,7 @@ Allows extending the list of `\ref`-like commands.
 
 ---
 
-## texlab.experimental.labelReferenceCommands
+## texlab.experimental.labelReferenceRangeCommands
 
 Allows extending the list of `\crefrange`-like commands.
 
