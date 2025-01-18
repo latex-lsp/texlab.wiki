@@ -261,6 +261,31 @@ See also [`texlab.symbols.allowedPatterns`](#texlabsymbolsallowedpatterns).
 
 ---
 
+## texlab.symbols.customEnvironments
+
+A list of objects that allows extending the list of environments that are part of the document symbols.
+
+See also [`texlab.symbols.allowedPatterns`](#texlabsymbolsallowedpatterns).
+
+**Type:** `SymbolEnvironmentOptions[]`
+
+```ts
+interface SymbolEnvironmentOptions {
+    // The name of the environment.
+    name: string;
+
+    // The name shown in the document symbols. By default, title case is used.
+    displayName?: string;
+
+    // If set, the server will try to match a label to environment and append its number.
+    label?: false;
+}
+```
+
+**Default value:** `[]`
+
+---
+
 ## texlab.formatterLineLength
 
 Defines the maximum amount of characters per line (0 = disable) when formatting BibTeX files.
