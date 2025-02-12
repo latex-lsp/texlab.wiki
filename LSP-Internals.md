@@ -7,6 +7,7 @@ These messages are _optional_ and it is up to the client to support them.
 ## Build Request
 
 The build request is sent from the client to the server to build a given LaTeX document.
+A `textDocumentBuild` experimental capability is used to indicate the presence of this custom request.
 
 _Request_:
 
@@ -65,6 +66,7 @@ enum BuildStatus {
 ## Forward Search Request
 
 The forward search request is sent from the client to the server when the user requests a forward search via SyncTeX.
+A `textDocumentForwardSearch` experimental capability is used to indicate the presence of this custom request.
 
 _Request_:
 
