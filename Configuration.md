@@ -375,6 +375,21 @@ Possibles values are:
 
 ---
 
+## texlab.hover.symbols
+
+Modifies the way symbol-like commands (e. g. `\epsilon`) are displayed during a hover request.
+Possible values are:
+- `none`: No hover is shown
+- `glyph`: If available, the command is shown using a unicode character
+- `image`: If available, a markdown image preview is returned. If not, the `glyph` method is tried next.
+
+**Type:** `string`
+
+**Default value:** `image`
+
+---
+
+
 ## texlab.inlayHints.labelDefinitions
 
 When enabled, the server will return inlay hints for `\label`-like commands.
