@@ -117,6 +117,7 @@ to their `CompletionItemKind` and `SymbolKind`.
 | ------------------------- | -------------------- | -------------------- |
 | Command                   | `Function` (3)       | `Function` (12)      |
 | Command Argument          | `Value` (12)         | `Number` (16)        |
+| Command Definition        |                      | `Key` (20)           |
 | Snippet                   | `Snippet` (15)       |                      |
 | Environment               | `Enum` (13)          | `Enum` (10)          |
 | Section                   | `Module` (9)         | `Module` (2)         |
