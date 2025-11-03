@@ -536,3 +536,17 @@ See `texlab.experimental.labelDefinitionPrefixes` for more details.
 **Type:** `(string, string)[]`
 
 **Default value:** `[]`
+
+---
+
+## texlab.experimental.glossaryReferenceCommands
+
+Allows extending the list of `\gls`-like commands.
+
+_Hint_: Additional commands need to be written without a leading `\` (e. g. `foo` instead of `\foo`).
+
+**Type**: `string[]`
+
+**Default value**: `[]`
+
+----
