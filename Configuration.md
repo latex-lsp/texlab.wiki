@@ -310,7 +310,7 @@ Possible values are either `texlab` or `latexindent`.
 ## texlab.latexFormatter
 
 Defines the formatter to use for LaTeX formatting.
-Possible values are either `texlab` or `latexindent`.
+Possible values are either `texlab`, `latexindent` or `tex-fmt`.
 Note that `texlab` is not implemented yet.
 
 **Type:** `string`
