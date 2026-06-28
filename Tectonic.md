@@ -7,7 +7,7 @@ See `tectonic --help` for more information about the flags.
 
 **Hint:**
 
-Please make sure to set `texlab.auxDirectory` if you change the build directory with the `--outdir` argument.
+Please make sure to set `texlab.build.pdfDirectory` and `texlab.build.auxDirectory` to the configured output directory (see `--outdir` argument).
 
 Also, `--keep-intermediates` is recommended because they allow `texlab`
 to find out the section numbers and show them in the completion.
@@ -27,7 +27,9 @@ Without the `--keep-logs` flag, `texlab` won't be able to report compilation war
     "--synctex",
     "--keep-logs",
     "--keep-intermediates"
-  ]
+  ],
+  "texlab.build.pdfDirectory": "build",
+  "texlab.build.auxDirectory": "build"
 }
 ```
 
@@ -41,6 +43,8 @@ Without the `--keep-logs` flag, `texlab` won't be able to report compilation war
     "--synctex",
     "--keep-logs",
     "--keep-intermediates"
-  ]
+  ],
+  "texlab.build.pdfDirectory": "build",
+  "texlab.build.auxDirectory": "build"
 }
 ```
