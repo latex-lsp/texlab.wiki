@@ -299,7 +299,7 @@ Defines the maximum amount of characters per line (0 = disable) when formatting 
 ## texlab.bibtexFormatter
 
 Defines the formatter to use for BibTeX formatting.
-Possible values are either `texlab` or `latexindent`.
+Possible values are either `texlab`, `latexindent` or `none`.
 
 **Type:** `string`
 
@@ -310,7 +310,7 @@ Possible values are either `texlab` or `latexindent`.
 ## texlab.latexFormatter
 
 Defines the formatter to use for LaTeX formatting.
-Possible values are either `texlab`, `latexindent` or `tex-fmt`.
+Possible values are either `texlab`, `latexindent`, `tex-fmt` or `none`.
 Note that `texlab` is not implemented yet.
 
 **Type:** `string`
